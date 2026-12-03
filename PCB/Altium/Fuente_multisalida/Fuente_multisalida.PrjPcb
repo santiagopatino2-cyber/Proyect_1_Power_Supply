@@ -69,8 +69,8 @@ DocumentUniqueId=TAGEWFXP
 [Document2]
 DocumentPath=01_Rectificador.SchDoc
 AnnotationEnabled=0
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
+AnnotateStartValue=101
+AnnotationIndexControlEnabled=1
 AnnotateSuffix=
 AnnotateScope=All
 AnnotateOrder=1
@@ -85,7 +85,7 @@ DocumentUniqueId=MGQMYYEW
 
 [Document3]
 DocumentPath=02_Buck_12V_5V.SchDoc
-AnnotationEnabled=1
+AnnotationEnabled=0
 AnnotateStartValue=201
 AnnotationIndexControlEnabled=1
 AnnotateSuffix=
@@ -103,8 +103,8 @@ DocumentUniqueId=HKQUQCVJ
 [Document4]
 DocumentPath=03_Buck_3V3.SchDoc
 AnnotationEnabled=0
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
+AnnotateStartValue=301
+AnnotationIndexControlEnabled=1
 AnnotateSuffix=
 AnnotateScope=All
 AnnotateOrder=3
@@ -137,8 +137,8 @@ DocumentUniqueId=GBHBEUAT
 [Document6]
 DocumentPath=05_Salida_Variable.SchDoc
 AnnotationEnabled=0
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
+AnnotateStartValue=501
+AnnotationIndexControlEnabled=1
 AnnotateSuffix=
 AnnotateScope=All
 AnnotateOrder=5
@@ -153,9 +153,9 @@ DocumentUniqueId=FGYRWTBF
 
 [Document7]
 DocumentPath=06_Conectores.SchDoc
-AnnotationEnabled=0
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
+AnnotationEnabled=1
+AnnotateStartValue=601
+AnnotationIndexControlEnabled=1
 AnnotateSuffix=
 AnnotateScope=All
 AnnotateOrder=6
