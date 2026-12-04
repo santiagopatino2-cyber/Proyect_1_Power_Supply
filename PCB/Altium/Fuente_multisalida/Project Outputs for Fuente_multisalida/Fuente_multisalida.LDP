@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Santy\Prototipado\Power Supply\Fuente de Poder\Proyect_1_Power_Supply\PCB\Altium\Fuente_multisalida\Fuente_multisalida.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=fuente_multisalida-plated.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_NonPlated_Thru_Holes|DrillFile=fuente_multisalida-nonplated.txt|DrillLayers=gtl,gbl

@@ -207,34 +207,50 @@ DocumentPath=Project Outputs for Fuente_multisalida\Design Rule Check - Fuente_m
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.EXTREP
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida-NonPlated.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument3]
-DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GBL
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida-Plated.TXT
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GBS
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.DRR
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GM
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.EXTREP
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GTL
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GBL
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GTO
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GBS
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GTS
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GM
 DItemRevisionGUID=
 
 [GeneratedDocument9]
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GTL
+DItemRevisionGUID=
+
+[GeneratedDocument10]
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GTO
+DItemRevisionGUID=
+
+[GeneratedDocument11]
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.GTS
+DItemRevisionGUID=
+
+[GeneratedDocument12]
+DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.LDP
+DItemRevisionGUID=
+
+[GeneratedDocument13]
 DocumentPath=Project Outputs for Fuente_multisalida\Fuente_multisalida.REP
 DItemRevisionGUID=
 
@@ -491,6 +507,10 @@ OutputName1=NC Drill Files
 OutputDocumentPath1=
 OutputVariantName1=
 OutputDefault1=0
+Configuration1_Name1=ForceUpdateSettings
+Configuration1_Item1=False
+Configuration1_Name2=OutputConfigurationParameter1
+Configuration1_Item2=BoardEdgeRoutToolDia=2000000|GenerateBoardEdgeRout=False|GenerateDrilledSlotsG85=False|GenerateEIADrillFile=False|GenerateSeparatePlatedNonPlatedFiles=True|GenerateSeparateViaTypeFiles=False|GenerateToolsByDrillSymbols=False|NumberOfDecimals=4|NumberOfUnits=4|OptimizeChangeLocationCommands=True|OriginPosition=Relative|Record=DrillView|Units=Metric|ZeroesMode=SuppressLeadingZeroes|DocumentPath=C:\Santy\Prototipado\Power Supply\Fuente de Poder\Proyect_1_Power_Supply\PCB\Altium\Fuente_multisalida\Fuente_multisalida.PcbDoc
 OutputType2=Mask
 OutputName2=Solder/Paste Mask Prints
 OutputDocumentPath2=
