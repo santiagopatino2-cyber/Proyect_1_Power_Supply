@@ -3,6 +3,10 @@
 **Diseño y Prototipado Electrónico · Ingeniería Mecatrónica**  
 Universidad Tecnológica de Pereira | Santiago Patiño Ramírez | 2026
 
+[![Librerías de Altium](https://img.shields.io/badge/GitHub-Librer%C3%ADas%20de%20Altium-24292f?logo=github&style=for-the-badge)](https://github.com/santiagopatino2-cyber/AD_Llibraries)
+![Altium Designer](https://img.shields.io/badge/Altium%20Designer-25-A5915F?style=for-the-badge)
+![Fusion 360](https://img.shields.io/badge/Autodesk-Fusion%20360-F28C28?style=for-the-badge)
+
 > Una sola PCB, cinco niveles de alimentación y una arquitectura modular para aplicaciones electrónicas de laboratorio.
 
 ![Vista isométrica de la fuente multisalida](Documentaci%C3%B3n/Imagenes/PCB_3D_Isometrica.jpeg)
@@ -59,8 +63,22 @@ flowchart TD
 | [📚 Documentación](Documentaci%C3%B3n/) | Requisitos, diagramas, cálculos, manual, BOM, datasheets y evidencias. |
 | [🛠️ Altium](PCB/Altium/) | Proyecto electrónico editable, esquemáticos, PCB y salidas del proyecto. |
 | [📄 Esquemáticos y plano](Documentaci%C3%B3n/Fuente_multisalida.pdf) | PDF de las siete hojas esquemáticas y plano de la PCB. |
-| [📦 Modelo STEP](Documentaci%C3%B3n/Modelo%203d/Fuente_multisalida.step) | Representación mecánica exportada. |
+| [📦 Modelo STEP de la PCB](Documentaci%C3%B3n/Modelo%203d/Fuente_multisalida.step) | Modelo tridimensional de la tarjeta electrónica. |
+| [🧰 Diseño mecánico](Documentaci%C3%B3n/Modelo%203d/) | Modelos CAD de la fuente y su integración mecánica. |
+| [🧩 Librerías de Altium](https://github.com/santiagopatino2-cyber/AD_Llibraries) | Repositorio independiente de símbolos, footprints, librerías integradas y modelos 3D. |
 | [📖 Manual de usuario](Documentaci%C3%B3n/Manual_de_usuario.pdf) | Descripción, conexiones previstas y precauciones. |
+
+## 🧩 Librerías de componentes
+
+Las librerías electrónicas se organizan en un repositorio independiente, que reúne los recursos de diseño utilizados en Altium Designer: símbolos esquemáticos (`.SchLib`), huellas (`.PcbLib`), librerías integradas (`.IntLib`) y modelos tridimensionales (`.step`).
+
+**[Consultar y descargar las librerías de Altium →](https://github.com/santiagopatino2-cyber/AD_Llibraries)**
+
+## 📦 Integración mecánica
+
+El diseño de la carcasa, desarrollado en Fusion 360, contempla una distribución interna para la PCB y el transformador toroidal, soportes de montaje, una tapa desmontable con ventilación y una abertura de acceso a las borneras de salida. La representación CAD complementa el diseño electrónico.
+
+[Explorar los modelos 3D](Documentaci%C3%B3n/Modelo%203d/)
 
 ## ✅ Resultado del proyecto
 
@@ -68,7 +86,7 @@ La entrega reúne el diseño esquemático, la PCB enrutada, las cotas, la serigr
 
 El reporte DRC del 3 de diciembre de 2026 (22:31) registra **0 advertencias, 0 violaciones y 0 problemas de integridad** en la revisión documentada.
 
-> **Alcance:** entrega académica de diseño electrónico, sin fabricación ni ensayos físicos. No energizar sin revisión y validación por personal calificado.
+> **Alcance:** entrega académica de diseño electrónico y representación mecánica conceptual, sin fabricación ni ensayos físicos. No energizar sin revisión y validación por personal calificado.
 
 ## 🎓 Créditos
 
