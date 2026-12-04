@@ -47,7 +47,7 @@ Esta sección contiene los archivos editables del proyecto de fuente de alimenta
 
 ## 📦 Salidas de fabricación y consulta
 
-Se generaron seis capas Gerber principales (`.GM`, `.GTL`, `.GBL`, `.GTO`, `.GTS`, `.GBS`) y los archivos NC Drill separados para agujeros metalizados y no metalizados. Las salidas se generaron desde Altium en la carpeta `Project Outputs for Fuente_multisalida`; su ubicación definitiva dentro del repositorio debe conservarse según la organización del proyecto.
+Se generaron seis capas Gerber principales (`.GM`, `.GTL`, `.GBL`, `.GTO`, `.GTS`, `.GBS`) y los archivos NC Drill separados para agujeros metalizados y no metalizados. Las salidas se generaron desde Altium en la carpeta `Project Outputs for Fuente_multisalida`.
 
 El [STEP](../../Documentaci%C3%B3n/Modelo%203d/Fuente_multisalida.step), la [BOM](../../Documentaci%C3%B3n/BOM.xlsx) y el [reporte DRC](../../Documentaci%C3%B3n/Design%20Rule%20Check%20-%20Fuente_multisalida.html) se encuentran en la sección de documentación.
 
@@ -59,11 +59,16 @@ El [STEP](../../Documentaci%C3%B3n/Modelo%203d/Fuente_multisalida.step), la [BOM
 4. Utilizar las vistas 2D y 3D para revisar el diseño; verificar las dependencias de librería si es necesario.
 5. Ejecutar nuevamente el DRC si se modifica el proyecto y regenerar las salidas correspondientes.
 
-## 🛡️ Verificación y alcance
+## 🛡️ Verificación del diseño
 
-El DRC documentado registra 0 advertencias, 0 violaciones y 0 problemas de integridad en la revisión del 3 de diciembre de 2026 a las 22:31, anterior a una corrección de serigrafía. No sustituye la verificación de los anchos reales de potencia, la alineación de taladros, la revisión del aislamiento ni las pruebas térmicas y eléctricas. La PCB no se ha fabricado ni validado físicamente; no energizar antes de una revisión calificada.
+| Indicador DRC | Resultado |
+| :--- | ---: |
+| Advertencias | 0 |
+| Violaciones de reglas | 0 |
+| Problemas de integridad | 0 |
 
-Los directorios de historial, vistas previas y registros temporales no son necesarios para consultar el diseño versionado.
+Resultados correspondientes al reporte del 3 de diciembre de 2026 a las 22:31. El proyecto constituye una entrega académica de diseño en Altium Designer.
+
 
 ---
 

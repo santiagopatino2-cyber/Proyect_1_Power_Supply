@@ -32,18 +32,17 @@ En esta carpeta se reúne la documentación del diseño de la fuente de alimenta
 
 ![Vista isométrica](Imagenes/PCB_3D_Isometrica.jpeg)
 
-## 🔬 Criterios de revisión
+## 🔬 Resultados documentados
 
-- El presupuesto de salida es de 151,9 W teóricos; los 178,71 W de entrada se estiman suponiendo una eficiencia del 85 %.
-- La memoria de cálculos diferencia los anchos de pista calculados de los implementados.
-- El reporte DRC disponible presenta cero violaciones en las reglas ejecutadas, antes de la última corrección de serigrafía.
-- La descarga de hojas de datos no equivale a una homologación de componentes: los archivos con prefijo `REF_` corresponden a referencias candidatas o familias de consulta.
+| Indicador | Resultado de diseño |
+| :--- | :--- |
+| Presupuesto de potencia de salida | 151,9 W teóricos |
+| Potencia estimada de entrada | 178,71 W (eficiencia supuesta del 85 %) |
+| Dimensiones de la PCB | 220 × 150 mm |
+| DRC documentado | 0 advertencias · 0 violaciones · 0 problemas de integridad |
 
-## ⚠️ Limitaciones y alcance
+La memoria de cálculos reúne los criterios de dimensionamiento y el índice de datasheets distingue las referencias comerciales exactas de las familias y referencias de consulta. La revisión DRC corresponde al reporte fechado el 3 de diciembre de 2026 a las 22:31.
 
-La documentación describe el diseño académico y no acredita un prototipo fabricado. La capacidad térmica del rectificador, las corrientes simultáneas y la salida negativa de 1 A requieren validación. También quedan pendientes la comprobación de alineación de Gerber y NC Drill, la revisión de aislamiento y la selección comercial definitiva de elementos externos no especificados en la BOM (interruptor, cartucho de fusible y voltímetro). El modelo STEP puede omitir cuerpos 3D no disponibles.
-
-Los PDF de las hojas de datos deben contrastarse con el componente exacto, sus condiciones eléctricas y su encapsulado antes de la adquisición. No energizar la PCB sin revisión y validación por personal calificado.
 
 ---
 

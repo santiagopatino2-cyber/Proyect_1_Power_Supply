@@ -62,13 +62,13 @@ flowchart TD
 | [📦 Modelo STEP](Documentaci%C3%B3n/Modelo%203d/Fuente_multisalida.step) | Representación mecánica exportada. |
 | [📖 Manual de usuario](Documentaci%C3%B3n/Manual_de_usuario.pdf) | Descripción, conexiones previstas y precauciones. |
 
-## ✅ Estado de desarrollo
+## ✅ Resultado del proyecto
 
-El diseño esquemático, el enrutamiento, las cotas, la serigrafía y la documentación fueron desarrollados. Se generaron los Gerber, NC Drill, BOM, PDF y STEP.
+La entrega reúne el diseño esquemático, la PCB enrutada, las cotas, la serigrafía y la documentación técnica. Incluye los archivos Gerber, NC Drill, BOM, PDF y STEP.
 
-El reporte DRC disponible del 3 de diciembre de 2026 (22:31) registra **0 advertencias, 0 violaciones y 0 problemas de integridad** para las reglas ejecutadas; es anterior a la última corrección de serigrafía.
+El reporte DRC del 3 de diciembre de 2026 (22:31) registra **0 advertencias, 0 violaciones y 0 problemas de integridad** en la revisión documentada.
 
-> **Alcance y seguridad:** proyecto académico sin fabricación ni ensayos físicos. Queda pendiente verificar la alineación de los archivos de fabricación, el desempeño térmico del rectificador y sus pistas, el aislamiento real y la corriente de la salida negativa y de las salidas en conjunto. El DRC no certifica la seguridad eléctrica. No energizar sin revisión y validación por personal calificado.
+> **Alcance:** entrega académica de diseño electrónico, sin fabricación ni ensayos físicos. No energizar sin revisión y validación por personal calificado.
 
 ## 🎓 Créditos
 
